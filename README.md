@@ -15,7 +15,8 @@ rechtlich notwendigen Seiten der App „Schafkopf Tracker“ (iPhone, iPad und A
 | `assets/og/og-vorlage.html` | Quelle des Vorschaubilds – wird nicht verlinkt |
 | `assets/og/render-og.mjs` | Rendert die Vorlage zu `og-image.jpg` |
 | `schafkopf-abrechnen.html` | Erreichbar unter `/schafkopf-abrechnen` (ohne Endung; Canonical, Links und Sitemap nutzen diese Adresse). Ratgeber zur Abrechnung: Augen, Tarife mit Preistabelle, Laufende, Verdopplungen, Ramsch, Glossar und FAQ. FAQ und Glossar stehen auch im JSON-LD (FAQPage, DefinedTermSet) – beide Stellen gleich halten |
-| `datenschutz.html`, `impressum.html`, `support.html` | Bestehende Seiten, unverändert |
+| `datenschutz.html`, `impressum.html`, `support.html` | Rechtliches und Kontakt; Seitennavigation am Ende, bei allen drei gleich halten |
+| `404.html` | Fehlerseite für unbekannte Adressen, von GitHub Pages automatisch ausgeliefert |
 | `robots.txt`, `sitemap.xml` | Suchmaschinen-Basics, KI-Crawler ausdrücklich erlaubt |
 | `llms.txt` | Kurzfassung der Seite in Markdown für Sprachmodelle |
 | `logo.svg`, `logo.png`, `apple-touch-icon.png` | App-Icon, Favicon, Social-Preview |
