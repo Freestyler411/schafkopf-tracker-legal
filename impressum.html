@@ -19,6 +19,9 @@
       border-radius: 20%; /* Verleiht App-Icons den typischen abgerundeten Look */
       display: block;
     }
+    .seiten { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid #dfe6e1; }
+    .seiten ul { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem 1.4rem;
+                 margin: 0; padding: 0; }
   </style>
 </head>
 <body>
@@ -43,6 +46,15 @@
 
   <h2>Verantwortlich für den Inhalt</h2>
   <p>Adrian Pomayr (Anschrift wie oben)</p>
+
+  <nav class="seiten" aria-label="Weitere Seiten">
+    <ul>
+      <li><a href="/">Startseite</a></li>
+      <li><a href="/datenschutz.html">Datenschutz</a></li>
+      <li><a href="/support.html">Support</a></li>
+      <li><a href="/impressum.html" aria-current="page">Impressum</a></li>
+    </ul>
+  </nav>
 
   <!-- Cloudflare Web Analytics: cookielos, ohne geräteübergreifende
        Wiedererkennung. Siehe Abschnitt 12 der Datenschutzerklärung. -->
